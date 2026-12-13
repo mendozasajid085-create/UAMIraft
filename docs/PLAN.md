@@ -29,13 +29,15 @@ Los valores son iniciales. El hambre se mide en puntos (2 puntos = 1 muslo).
 | Pambazo | pan + papa + chuleta cocida + salsa | 11 | Absorción I, 30 s |
 | Esquites | tazón + 2 trigos (hacen de maíz) + bayas dulces | 7 | Visión nocturna, 30 s |
 
-**Ingredientes nuevos:** masa, tortilla, totopos, salsa verde y tamal.
+**Ingredientes nuevos:** masa, tortilla, totopos, salsa verde, tamal (con paso intermedio de tamal crudo) y chile verde.
 
-**Comal:** se coloca sobre fuego o fogata. Al usar masa sobre él, entrega una tortilla. No necesita menú propio.
+**Chile verde (adelantado de 1.1 a 1.0 en M2):** cultivo de 4 etapas. Las semillas aparecen en los cofres de todas las aldeas. Salsa verde y chile se comen aunque tengas el hambre llena y quitan medio corazón.
+
+**Comal:** se coloca sobre fuego o fogata. Al usar masa sobre él, entrega una tortilla. No necesita menú propio. Hasta M3 la tortilla sale de la fogata como receta provisional; M3 la elimina.
 
 **Logros:** «Primer trimestre» (usar el comal), «Desayuno de campeón» (comer una torta de chilaquiles) y «Pantera bien comida» (probar los cinco platillos).
 
-**Después:** quesillo, bebidas, cultivos de maíz y chile (1.1), y taquero con su puesto (1.2).
+**Después:** quesillo, bebidas, cultivo de maíz (1.1), y taquero con su puesto (1.2).
 
 ## Base técnica
 
@@ -56,8 +58,8 @@ También se necesitan Antigravity, Git y una cuenta con Minecraft Java. El id de
 | --- | --- | --- |
 | M0. Proyecto base | Plantilla oficial de Fabric, Git y reglas | `gradlew build` termina y el juego abre con el mod cargado |
 | M1. Primer platillo | Chilaquiles, con textura provisional | Se fabrican, se comen y protegen del fuego |
-| M2. Ingredientes | Masa, tortilla, totopos, salsa y tamal | Se obtienen en supervivencia |
-| M3. Comal | Bloque funcional | Produce tortillas solo con fuego debajo |
+| M2. Ingredientes | Masa, tortilla, totopos, salsa, tamal y cultivo de chile verde | Se obtienen en supervivencia |
+| M3. Comal | Bloque funcional; quitar la receta provisional de tortilla en fogata | Produce tortillas solo con fuego debajo |
 | M4. Menú | Los cuatro platillos restantes | Recetas y efectos coinciden con la tabla |
 | M5. Progresión | Logros y pestaña creativa | Los tres logros se desbloquean |
 | M6. Arte | Texturas de 16×16, nombres en es\_mx y en\_us | No hay texturas ni nombres faltantes |

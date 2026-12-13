@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0] - M2. Ingredientes y chile verde
+- Nuevos ingredientes: masa, tortilla, tamal crudo y tamal.
+- Cultivo de chile verde: semillas (`semillas_chile_verde`), planta de 4 etapas (`chile_verde_cultivo`) y chile (`chile_verde`).
+  - La planta madura suelta 1–3 chiles y semillas extra (con bonificación de fortuna).
+  - Semillas en los 16 cofres de aldea vanilla (25 %, 1–3 semillas) vía `LootTableEvents.MODIFY`.
+  - 1 chile verde → 2 semillas.
+- Recetas: masa (3 trigos → 2), totopos (tortilla en horno/ahumador), salsa verde (frasco + 2 chiles), tamal crudo (masa + pollo crudo + helecho) → tamal (fogata/ahumador).
+- **Tortilla en fogata: receta PROVISIONAL (`tortilla_fogata.json`). Eliminar en M3 al agregar el comal.**
+- Comida: tortilla y totopos (2, sat. 0.3), tamal (6, sat. 0.6). Salsa verde y chile verde (1, sat. 0.1) se comen con hambre llena y quitan medio corazón (daño mágico, ignora armadura).
+- Texturas provisionales originales de 16×16 y nombres en es_mx y en_us.
+
 ## [0.1.0] - M1. Primer platillo
 - Nueva clase `ModFoods`: único lugar donde se registran comidas e ingredientes.
 - Chilaquiles (`antojitosuami:chilaquiles`): 10 de hambre, saturación 0.8, Resistencia al fuego 60 s, devuelve el tazón, pila de 16.

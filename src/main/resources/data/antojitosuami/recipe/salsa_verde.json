@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "antojitosuami:chile_verde",
+    "antojitosuami:chile_verde"
+  ],
+  "result": {
+    "id": "antojitosuami:salsa_verde"
+  }
+}

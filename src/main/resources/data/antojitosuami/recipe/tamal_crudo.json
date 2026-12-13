@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "antojitosuami:masa",
+    "minecraft:chicken",
+    "minecraft:fern"
+  ],
+  "result": {
+    "id": "antojitosuami:tamal_crudo"
+  }
+}

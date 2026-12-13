@@ -1,6 +1,8 @@
 package mx.uami.antojitos;
 
+import mx.uami.antojitos.registry.ModBlocks;
 import mx.uami.antojitos.registry.ModFoods;
+import mx.uami.antojitos.registry.ModLoot;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
@@ -27,7 +29,9 @@ public class AntojitosUami implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
+		ModBlocks.init();
 		ModFoods.init();
+		ModLoot.init();
 
 		// Pestaña vanilla «Comida y bebidas». La pestaña propia del mod llega en M5.
 		ResourceKey<CreativeModeTab> comida = ResourceKey.create(

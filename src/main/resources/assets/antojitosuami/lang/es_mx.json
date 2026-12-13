@@ -1,5 +1,12 @@
 {
   "item.antojitosuami.chilaquiles": "Chilaquiles",
   "item.antojitosuami.totopos": "Totopos",
-  "item.antojitosuami.salsa_verde": "Salsa verde"
+  "item.antojitosuami.salsa_verde": "Salsa verde",
+  "item.antojitosuami.masa": "Masa",
+  "item.antojitosuami.tortilla": "Tortilla",
+  "item.antojitosuami.tamal_crudo": "Tamal crudo",
+  "item.antojitosuami.tamal": "Tamal",
+  "item.antojitosuami.chile_verde": "Chile verde",
+  "item.antojitosuami.semillas_chile_verde": "Semillas de chile verde",
+  "block.antojitosuami.chile_verde_cultivo": "Planta de chile verde"
 }

@@ -1,5 +1,12 @@
 {
   "item.antojitosuami.chilaquiles": "Chilaquiles",
   "item.antojitosuami.totopos": "Tortilla Chips",
-  "item.antojitosuami.salsa_verde": "Green Salsa"
+  "item.antojitosuami.salsa_verde": "Green Salsa",
+  "item.antojitosuami.masa": "Masa Dough",
+  "item.antojitosuami.tortilla": "Tortilla",
+  "item.antojitosuami.tamal_crudo": "Raw Tamale",
+  "item.antojitosuami.tamal": "Tamale",
+  "item.antojitosuami.chile_verde": "Green Chili",
+  "item.antojitosuami.semillas_chile_verde": "Green Chili Seeds",
+  "block.antojitosuami.chile_verde_cultivo": "Green Chili Plant"
 }

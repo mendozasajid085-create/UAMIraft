@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "antojitosuami:chile_verde"
+  ],
+  "result": {
+    "id": "antojitosuami:semillas_chile_verde",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "antojitosuami:block/chile_verde_cultivo_stage0"
+    },
+    "age=1": {
+      "model": "antojitosuami:block/chile_verde_cultivo_stage1"
+    },
+    "age=2": {
+      "model": "antojitosuami:block/chile_verde_cultivo_stage2"
+    },
+    "age=3": {
+      "model": "antojitosuami:block/chile_verde_cultivo_stage3"
+    }
+  }
+}
