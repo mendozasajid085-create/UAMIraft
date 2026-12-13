@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "antojitosuami:totopos",
+    "antojitosuami:salsa_verde",
+    "minecraft:milk_bucket"
+  ],
+  "result": {
+    "id": "antojitosuami:chilaquiles"
+  }
+}

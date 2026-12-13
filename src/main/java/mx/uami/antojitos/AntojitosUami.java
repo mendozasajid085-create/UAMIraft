@@ -1,8 +1,14 @@
 package mx.uami.antojitos;
 
-import net.fabricmc.api.ModInitializer;
+import mx.uami.antojitos.registry.ModFoods;
 
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTab;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -20,6 +26,13 @@ public class AntojitosUami implements ModInitializer {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
+
+		ModFoods.init();
+
+		// Pestaña vanilla «Comida y bebidas». La pestaña propia del mod llega en M5.
+		ResourceKey<CreativeModeTab> comida = ResourceKey.create(
+				Registries.CREATIVE_MODE_TAB, Identifier.withDefaultNamespace("food_and_drinks"));
+		CreativeModeTabEvents.modifyOutputEvent(comida).register(output -> ModFoods.todos().forEach(output::accept));
 
 		LOGGER.info("Antojitos UAM-I cargado. ¡Buen provecho!");
 	}
