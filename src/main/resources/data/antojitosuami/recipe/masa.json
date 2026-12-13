@@ -1,14 +1,11 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "key": {
-    "#": "minecraft:wheat"
-  },
-  "pattern": [
-    "###"
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat"
   ],
   "result": {
-    "id": "antojitosuami:masa",
-    "count": 2
+    "id": "antojitosuami:masa"
   }
 }

@@ -6,7 +6,7 @@
   - La planta madura suelta 1–3 chiles y semillas extra (con bonificación de fortuna).
   - Semillas en los 16 cofres de aldea vanilla (25 %, 1–3 semillas) vía `LootTableEvents.MODIFY`.
   - 1 chile verde → 2 semillas.
-- Recetas: masa (3 trigos → 2), totopos (tortilla en horno/ahumador), salsa verde (frasco + 2 chiles), tamal crudo (masa + pollo crudo + helecho) → tamal (fogata/ahumador).
+- Recetas: masa (2 trigos sin forma → 1; antes eran 3 en fila y chocaba con el pan), totopos (tortilla en horno/ahumador), salsa verde (frasco + 2 chiles), tamal crudo (masa + pollo crudo + helecho) → tamal (fogata/ahumador).
 - **Tortilla en fogata: receta PROVISIONAL (`tortilla_fogata.json`). Eliminar en M3 al agregar el comal.**
 - Comida: tortilla y totopos (2, sat. 0.3), tamal (6, sat. 0.6). Salsa verde y chile verde (1, sat. 0.1) se comen con hambre llena y quitan medio corazón (daño mágico, ignora armadura).
 - Texturas provisionales originales de 16×16 y nombres en es_mx y en_us.
