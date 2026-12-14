@@ -36,6 +36,10 @@ public final class ModFoods {
 	public static final Item CHILE_VERDE = registrarCon("chile_verde",
 			p -> new PicanteItem(p.food(comida(1, 0.1F, true))));
 
+	// --- Utensilios ---
+	public static final Item COMAL = registrarCon("comal",
+			p -> new BlockItem(ModBlocks.COMAL, p.useBlockDescriptionPrefix()));
+
 	// --- Ingredientes ---
 	public static final Item MASA = registrar("masa", p -> p);
 	public static final Item TORTILLA = registrar("tortilla", p -> p.food(comida(2, 0.3F, false)));

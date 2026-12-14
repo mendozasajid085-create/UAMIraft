@@ -8,5 +8,7 @@
   "item.antojitosuami.tamal": "Tamal",
   "item.antojitosuami.chile_verde": "Chile verde",
   "item.antojitosuami.semillas_chile_verde": "Semillas de chile verde",
-  "block.antojitosuami.chile_verde_cultivo": "Planta de chile verde"
+  "block.antojitosuami.chile_verde_cultivo": "Planta de chile verde",
+  "block.antojitosuami.comal": "Comal",
+  "block.antojitosuami.comal.frio": "El comal está frío: ponle fuego, una fogata o lava debajo"
 }

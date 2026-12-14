@@ -8,5 +8,7 @@
   "item.antojitosuami.tamal": "Tamale",
   "item.antojitosuami.chile_verde": "Green Chili",
   "item.antojitosuami.semillas_chile_verde": "Green Chili Seeds",
-  "block.antojitosuami.chile_verde_cultivo": "Green Chili Plant"
+  "block.antojitosuami.chile_verde_cultivo": "Green Chili Plant",
+  "block.antojitosuami.comal": "Comal",
+  "block.antojitosuami.comal.frio": "The comal is cold: put fire, a campfire or lava under it"
 }

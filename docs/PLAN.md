@@ -33,7 +33,7 @@ Los valores son iniciales. El hambre se mide en puntos (2 puntos = 1 muslo).
 
 **Chile verde (adelantado de 1.1 a 1.0 en M2):** cultivo de 4 etapas. Las semillas aparecen en los cofres de todas las aldeas. Salsa verde y chile se comen aunque tengas el hambre llena y quitan medio corazón.
 
-**Comal:** se coloca sobre fuego o fogata. Al usar masa sobre él, entrega una tortilla. No necesita menú propio. Hasta M3 la tortilla sale de la fogata como receta provisional; M3 la elimina.
+**Comal:** se coloca sobre fuego, fogata encendida o lava. Al usar masa sobre él, entrega una tortilla al instante. No necesita menú propio. Receta: 3 lingotes de hierro en fila. La tortilla solo sale del comal.
 
 **Logros:** «Primer trimestre» (usar el comal), «Desayuno de campeón» (comer una torta de chilaquiles) y «Pantera bien comida» (probar los cinco platillos).
 

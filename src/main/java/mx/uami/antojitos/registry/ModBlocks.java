@@ -2,6 +2,7 @@ package mx.uami.antojitos.registry;
 
 import mx.uami.antojitos.AntojitosUami;
 import mx.uami.antojitos.block.ChileVerdeCropBlock;
+import mx.uami.antojitos.block.ComalBlock;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -24,6 +25,15 @@ public final class ModBlocks {
 					.instabreak()
 					.sound(BlockSoundSets.CROP)
 					.pushReaction(PushReaction.POPPED)));
+
+	public static final Block COMAL = register("comal", key ->
+			new ComalBlock(BlockBehaviour.Properties.of()
+					.setId(key)
+					.mapColor(MapColor.METAL)
+					.strength(2.0F, 6.0F)
+					.requiresCorrectToolForDrops()
+					.noOcclusion()
+					.sound(BlockSoundSets.METAL)));
 
 	private ModBlocks() {
 	}

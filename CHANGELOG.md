@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0] - M3. Comal
+- Nuevo bloque `antojitosuami:comal` (disco de hierro, 2 px de alto). Se pica con pico.
+- Receta: 3 lingotes de hierro en fila.
+- Clic derecho con masa: entrega 1 tortilla al instante, solo con calor debajo (fuego, fuego de almas, fogata encendida o lava). Sin calor muestra «El comal está frío».
+- Eliminada la receta provisional `tortilla_fogata.json`: la tortilla ahora solo sale del comal.
+
 ## [0.2.0] - M2. Ingredientes y chile verde
 - Nuevos ingredientes: masa, tortilla, tamal crudo y tamal.
 - Cultivo de chile verde: semillas (`semillas_chile_verde`), planta de 4 etapas (`chile_verde_cultivo`) y chile (`chile_verde`).
